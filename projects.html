@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | Проекты</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <div>
+                <h1 class="logo">Моё портфолио</h1>
+                <p class="logo-subtitle">Студентка и будущий веб-разработчик</p>
+            </div>
+
+            <button id="theme-toggle" class="theme-btn">Сменить тему</button>
+        </div>
+
+        <nav class="nav container">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О себе</a>
+            <a href="projects.html" class="active">Проекты</a>
+            <a href="contact.html">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Мои проекты</h2>
+
+            <div class="project-card">
+             
+                <div>
+                    <h3>Сайт-портфолио</h3>
+                    <p>
+                        Учебный проект — персональный сайт-портфолио,
+                        созданный в рамках дисциплины «Веб-технологии».
+                    </p>
+                    <p><strong>Технологии:</strong> HTML, CSS, JavaScript</p>
+                    <p>
+                        <a href="index.html">Открыть проект</a> |
+                        <a href="https://github.com/" target="_blank">Репозиторий</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Будущие проекты</h2>
+            <ul class="future-list">
+                <li>Лендинг для личного бренда</li>
+                <li>Интерактивный сайт с анимацией</li>
+                <li>Мини-приложение на JavaScript</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> dilkaaaa159-cmyk</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

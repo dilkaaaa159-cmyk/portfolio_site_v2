@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | Контакты</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <div>
+                <h1 class="logo">Моё портфолио</h1>
+                <p class="logo-subtitle">Студентка и будущий веб-разработчик</p>
+            </div>
+
+            <button id="theme-toggle" class="theme-btn">Сменить тему</button>
+        </div>
+
+        <nav class="nav container">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О себе</a>
+            <a href="projects.html">Проекты</a>
+            <a href="contact.html" class="active">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Контакты</h2>
+            <p><strong>Email:</strong> dilkaaaa159@example.com</p>
+            <p><strong>Telegram:</strong> @your_username</p>
+            <p><strong>GitHub:</strong> github.com/your_username</p>
+        </section>
+
+        <section class="card">
+            <h2>Форма обратной связи</h2>
+
+            <form id="contact-form" class="contact-form">
+                <label for="name">Имя</label>
+                <input type="text" id="name" name="name" placeholder="Введите имя" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Введите email" required>
+
+                <label for="message">Сообщение</label>
+                <textarea id="message" name="message" rows="6" placeholder="Введите сообщение" required></textarea>
+
+                <button type="submit" class="btn">Отправить</button>
+            </form>
+
+            <p id="form-message" class="form-message"></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> dilkaaaa159-cmyk</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
